@@ -81,7 +81,9 @@
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
         <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
         <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
       </p>
+      <a href="https://loan-risk-checker.streamlit.app/"><b>Live demo →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Shahzama/it-sector-financial-analysis">📑 IT Sector Financial Analysis</a></h3>
