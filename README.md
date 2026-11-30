@@ -15,12 +15,13 @@
 
 ## 🧑‍💻 About me
 
-- **Software Engineer** with **3+ years** of experience building data-driven web apps for **finance, pharma and industrial** teams. Previously at **Accenture**.
-- **Growing into data analytics**: analysing data with **SQL, Power BI, Tableau and Snowflake**, then turning it into clear **analytics dashboards and visualizations**. Google Data Analytics certified.
-- I care about **performance** (memoization, code splitting, fewer re-renders) and **accessibility**.
-- MBA in Financial and IT Management, so I bring business context to the UI I build.
+- **Software Engineer** with **about 3 years** of experience building frontend apps in **React, Angular and TypeScript**. Currently a Software Engineering Analyst at SAAD Automation, previously at **Accenture**.
+- Built a **portfolio dashboard for a global bank** (Angular, NgRx) and the **React frontend for a pharma analytics platform** with AI-generated search results.
+- I care about **performance** (lazy loading, code splitting, memoization), and I test my components with Jasmine, Vitest and React Testing Library.
+- Comfortable beyond the UI: I integrate **Node.js/Express REST APIs** and work with **SQL, Power BI and Tableau**, which helps when building data-heavy interfaces. Google Data Analytics certified.
+- MBA in Financial Management (IT minor), so I understand the business side of the products I build.
 
-## 🚀 Featured projects
+## 🚀 Software and AI projects
 
 <table>
   <tr>
@@ -64,6 +65,31 @@
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
       </p>
       <a href="https://deep-sentiments.netlify.app"><b>Live site →</b></a>
+    </td>
+  </tr>
+</table>
+
+## 📈 Finance and analytics projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Shahzama/credit-risk-model">🏦 Credit Risk Model</a></h3>
+      <p>A probability-of-default model on 1,000 historical loans. Ranks borrowers into risk bands and sets the approval cut-off by what each wrong decision costs the bank. Evaluated with AUC, Gini and KS.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Shahzama/it-sector-financial-analysis">📑 IT Sector Financial Analysis</a></h3>
+      <p>TCS vs Infosys vs Wipro over six years: ratio analysis, DuPont breakdown and cash flow quality, built as a fully formula-driven Excel model.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+        <img src="https://img.shields.io/badge/Financial_Analysis-334155?style=flat-square" alt="Financial Analysis" />
+      </p>
     </td>
   </tr>
 </table>
